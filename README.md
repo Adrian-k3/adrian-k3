@@ -88,7 +88,7 @@ Moja specjalność to praktyczne, skuteczne rozwiązania – **szybko, skuteczni
 </div>
 
 - **adrianradwan.pl** — Static HTML, terminal theme, dark-mode first, Vercel/Linear/Stripe vibes
-- **sklep.adrianradwan.pl** — WordPress + WooCommerce, custom child theme (`adrian-gsm-fix-child`), 6 custom Gutenberg blocks, OLX import automation
+- **sklep.adrianradwan.pl** — WordPress + WooCommerce, OLX import automation
 - **blog.adrianradwan.pl** — Planned, technical blog on AI, automation, hardware repair
 
 ### 🤝 **Współpraca**
@@ -116,7 +116,6 @@ Szukam możliwości współpracy w obszarze:
 
 - **Zespół Szkół Technicznych im. Wincentego Pola**, Gorlice
 - Ciągłe doskonalenie umiejętności w najnowszych technologiach
-- **AI Learning Course** (Obsidian vault): 12 modułów + 5 bonusów, ~146KB, Fundamentals → ML → DL → NLP → GenAI → Prompt Engineering → RAG → AI Agents → Fine-tuning → Business AI → Ethics → Projects
 
 ---
 
