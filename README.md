@@ -101,18 +101,6 @@ Szukam możliwości współpracy w obszarze:
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Adrian's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Adrian-k3&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Adrian-k3&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Adrian-k3&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D)
-
-</div>
-
----
 
 ## 📈 Activity Graph
 
@@ -122,18 +110,7 @@ Szukam możliwości współpracy w obszarze:
 
 </div>
 
----
 
-## 🐍 Snake Eating Contributions
-
-<div align="center">
-
-![Snake eating contributions](https://raw.githubusercontent.com/Adrian-k3/Adrian-k3/main/snake-dark.svg#gh-dark-mode-only)
-![Snake eating contributions](https://raw.githubusercontent.com/Adrian-k3/Adrian-k3/main/snake-light.svg#gh-light-mode-only)
-
-</div>
-
----
 
 ## 🎓 Edukacja & Certyfikaty
 
