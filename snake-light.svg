@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 160" width="1280" height="160">
+  <defs>
+    <linearGradient id="snake-bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F6F8FA;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="snake-body-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0066CC;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#00A67E;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6F42C1;stop-opacity:1" />
+    </linearGradient>
+    <filter id="snake-glow-light">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1280" height="160" fill="url(#snake-bg-light)"/>
+  
+  <!-- Grid -->
+  <pattern id="snake-grid-light" width="20" height="20" patternUnits="userSpaceOnUse">
+    <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#D0D7DE" stroke-width="0.3"/>
+  </pattern>
+  <rect width="1280" height="160" fill="url(#snake-grid-light)" opacity="0.5"/>
+  
+  <!-- Snake path - eating contributions -->
+  <path d="M 50,80 Q 200,20 350,80 Q 500,140 650,80 Q 800,20 950,80 Q 1100,140 1230,80" 
+        fill="none" stroke="url(#snake-body-light)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" filter="url(#snake-glow-light)">
+    <animateMotion path="M 50,80 Q 200,20 350,80 Q 500,140 650,80 Q 800,20 950,80 Q 1100,140 1230,80" dur="8s" repeatCount="indefinite" rotate="auto"/>
+  </path>
+  
+  <!-- Snake head -->
+  <circle r="12" fill="#00A67E" filter="url(#snake-glow-light)">
+    <animateMotion path="M 50,80 Q 200,20 350,80 Q 500,140 650,80 Q 800,20 950,80 Q 1100,140 1230,80" dur="8s" repeatCount="indefinite" rotate="auto"/>
+  </circle>
+  
+  <!-- Food dots (contributions) -->
+  <g fill="#0066CC" opacity="0.6">
+    <circle cx="200" cy="20" r="4"><animate attributeName="opacity" values="0.6;0;0.6" dur="8s" repeatCount="indefinite"/></circle>
+    <circle cx="350" cy="80" r="4"><animate attributeName="opacity" values="0.6;0;0.6" dur="8s" repeatCount="indefinite"/></circle>
+    <circle cx="500" cy="140" r="4"><animate attributeName="opacity" values="0.6;0;0.6" dur="8s" repeatCount="indefinite"/></circle>
+    <circle cx="650" cy="80" r="4"><animate attributeName="opacity" values="0.6;0;0.6" dur="8s" repeatCount="indefinite"/></circle>
+    <circle cx="800" cy="20" r="4"><animate attributeName="opacity" values="0.6;0;0.6" dur="8s" repeatCount="indefinite"/></circle>
+    <circle cx="950" cy="80" r="4"><animate attributeName="opacity" values="0.6;0;0.6" dur="8s" repeatCount="indefinite"/></circle>
+    <circle cx="1100" cy="140" r="4"><animate attributeName="opacity" values="0.6;0;0.6" dur="8s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>
