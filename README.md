@@ -2,9 +2,6 @@
 
 <div align="center">
 
-![Adrian Radwan Banner](https://raw.githubusercontent.com/Adrian-k3/Adrian-k3/main/dark.svg#gh-dark-mode-only)
-![Adrian Radwan Banner](https://raw.githubusercontent.com/Adrian-k3/Adrian-k3/main/light.svg#gh-light-mode-only)
-
 </div>
 
 ---
