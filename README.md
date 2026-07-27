@@ -108,10 +108,10 @@ Szukam możliwości współpracy w obszarze:
 
 <div align="center">
 
-![Adrian's GitHub Stats](https://github-readme-stats.vercel.app/api?username=adrian-k3&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=adrian-k3&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
+![Adrian's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Adrian-k3&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Adrian-k3&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=adrian-k3&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Adrian-k3&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D)
 
 </div>
 
@@ -121,7 +121,7 @@ Szukam możliwości współpracy w obszarze:
 
 <div align="center">
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=adrian-k3&theme=tokyo-night&hide_border=true&area=true)
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Adrian-k3&theme=tokyo-night&hide_border=true&area=true)
 
 </div>
 
@@ -131,8 +131,8 @@ Szukam możliwości współpracy w obszarze:
 
 <div align="center">
 
-![Snake eating contributions](https://raw.githubusercontent.com/Adrian-k3/Adrian-k3/output/snake-dark.svg#gh-dark-mode-only)
-![Snake eating contributions](https://raw.githubusercontent.com/Adrian-k3/Adrian-k3/output/snake-light.svg#gh-light-mode-only)
+![Snake eating contributions](https://raw.githubusercontent.com/Adrian-k3/Adrian-k3/main/snake-dark.svg#gh-dark-mode-only)
+![Snake eating contributions](https://raw.githubusercontent.com/Adrian-k3/Adrian-k3/main/snake-light.svg#gh-light-mode-only)
 
 </div>
 
@@ -179,17 +179,6 @@ Szukam możliwości współpracy w obszarze:
 > **Szybko, skutecznie, z gwarancją**
 
 Wierzę w praktyczne podejście do technologii. Każdy problem ma rozwiązanie, a moim celem jest je znaleźć najefektywniej.
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-![Featured Projects](https://raw.githubusercontent.com/Adrian-k3/Adrian-k3/main/projects.svg#gh-dark-mode-only)
-![Featured Projects](https://raw.githubusercontent.com/Adrian-k3/Adrian-k3/main/projects.svg#gh-light-mode-only)
-
-</div>
 
 ---
 
