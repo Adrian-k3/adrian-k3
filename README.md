@@ -2,8 +2,8 @@
 
 <div align="center">
 
-![Adrian Radwan Banner](https://raw.githubusercontent.com/adrian-k3/adrian-k3/main/dark.svg#gh-dark-mode-only)
-![Adrian Radwan Banner](https://raw.githubusercontent.com/adrian-k3/adrian-k3/main/light.svg#gh-light-mode-only)
+![Adrian Radwan Banner](https://raw.githubusercontent.com/Adrian-k3/Adrian-k3/main/dark.svg#gh-dark-mode-only)
+![Adrian Radwan Banner](https://raw.githubusercontent.com/Adrian-k3/Adrian-k3/main/light.svg#gh-light-mode-only)
 
 </div>
 
@@ -80,17 +80,19 @@ Moja specjalność to praktyczne, skuteczne rozwiązania – **szybko, skuteczni
 
 ## 🌐 Projekty & Współpraca
 
-<div align="center">
-
 ### 🔗 **Moje Projekty Online**
+
+<div align="center">
 
 [![adrianradwan.pl](https://img.shields.io/badge/adrianradwan.pl-000000?style=for-the-badge&logo=firefox&logoColor=white)](https://adrianradwan.pl)
 [![sklep.adrianradwan.pl](https://img.shields.io/badge/sklep.adrianradwan.pl-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)](https://sklep.adrianradwan.pl)
 [![blog.adrianradwan.pl](https://img.shields.io/badge/blog.adrianradwan.pl-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://blog.adrianradwan.pl)
 
-**adrianradwan.pl** — Static HTML, terminal theme, dark-mode first, Vercel/Linear/Stripe vibes  
-**sklep.adrianradwan.pl** — WordPress + WooCommerce, custom child theme (`adrian-gsm-fix-child`), 6 custom Gutenberg blocks, OLX import automation  
-**blog.adrianradwan.pl** — Planned, technical blog on AI, automation, hardware repair
+</div>
+
+- **adrianradwan.pl** — Static HTML, terminal theme, dark-mode first, Vercel/Linear/Stripe vibes
+- **sklep.adrianradwan.pl** — WordPress + WooCommerce, custom child theme (`adrian-gsm-fix-child`), 6 custom Gutenberg blocks, OLX import automation
+- **blog.adrianradwan.pl** — Planned, technical blog on AI, automation, hardware repair
 
 ### 🤝 **Współpraca**
 
@@ -100,8 +102,6 @@ Szukam możliwości współpracy w obszarze:
 - 🔧 **Projektów open-source** związanych z optymalizacją systemów
 - 💼 **Konsultacji technicznych** dla startupów i firm
 
-</div>
-
 ---
 
 ## 📊 GitHub Stats
@@ -109,7 +109,6 @@ Szukam możliwości współpracy w obszarze:
 <div align="center">
 
 ![Adrian's GitHub Stats](https://github-readme-stats.vercel.app/api?username=adrian-k3&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true)
-
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=adrian-k3&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=adrian-k3&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D)
@@ -128,11 +127,22 @@ Szukam możliwości współpracy w obszarze:
 
 ---
 
+## 🐍 Snake Eating Contributions
+
+<div align="center">
+
+![Snake eating contributions](https://raw.githubusercontent.com/Adrian-k3/Adrian-k3/output/snake-dark.svg#gh-dark-mode-only)
+![Snake eating contributions](https://raw.githubusercontent.com/Adrian-k3/Adrian-k3/output/snake-light.svg#gh-light-mode-only)
+
+</div>
+
+---
+
 ## 🎓 Edukacja & Certyfikaty
 
 - **Zespół Szkół Technicznych im. Wincentego Pola**, Gorlice
 - Ciągłe doskonalenie umiejętności w najnowszych technologiach
-- **AI Learning Course** (Obsidian vault): 12 modules + 5 bonuses, ~146KB, Fundamentals → ML → DL → NLP → GenAI → Prompt Engineering → RAG → AI Agents → Fine-tuning → Business AI → Ethics → Projects
+- **AI Learning Course** (Obsidian vault): 12 modułów + 5 bonusów, ~146KB, Fundamentals → ML → DL → NLP → GenAI → Prompt Engineering → RAG → AI Agents → Fine-tuning → Business AI → Ethics → Projects
 
 ---
 
@@ -156,9 +166,9 @@ Szukam możliwości współpracy w obszarze:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/adrian-radwan-4642813b7)
 [![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=firefox&logoColor=white)](https://adrianradwan.pl)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kontakt@adrianradwan.pl)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/adrian-k3)
-[![OLX](https://img.shields.io/badge/OLX-EC1C24?style=for-the-badge&logo=olx&logoColor=white)](https://www.olx.pl/oferty/uzytkownik/4kvLA/)
+[![Email](https://img.shields.io/badge/Email-10B981?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117)](mailto:kontakt@adrianradwan.pl)
+[![GitHub](https://img.shields.io/badge/GitHub-00D9FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/Adrian-k3)
+[![OLX](https://img.shields.io/badge/OLX-EC1C24?style=for-the-badge&logo=olx&logoColor=white&labelColor=0D1117)](https://www.olx.pl/oferty/uzytkownik/4kvLA/)
 
 </div>
 
@@ -172,6 +182,17 @@ Wierzę w praktyczne podejście do technologii. Każdy problem ma rozwiązanie, 
 
 ---
 
+## 🚀 Featured Projects
+
+<div align="center">
+
+![Featured Projects](https://raw.githubusercontent.com/Adrian-k3/Adrian-k3/main/projects.svg#gh-dark-mode-only)
+![Featured Projects](https://raw.githubusercontent.com/Adrian-k3/Adrian-k3/main/projects.svg#gh-light-mode-only)
+
+</div>
+
+---
+
 <div align="center">
 
 ### Zróbmy coś fajnego! Let's build something awesome! 🚀
@@ -179,17 +200,6 @@ Wierzę w praktyczne podejście do technologii. Każdy problem ma rozwiązanie, 
 **Zainteresowany współpracą?** → [Skontaktuj się ze mną!](mailto:kontakt@adrianradwan.pl)
 
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=Adrian-k3.Adrian-k3)
-![Profile Views](https://komarev.com/ghpvc/?username=adrian-k3&style=flat-square&color=00D9FF)
+![Profile Views](https://komarev.com/ghpvc/?username=Adrian-k3&style=flat-square&color=00D9FF)
 
-</div>
-
-<!-- Snake eating contributions -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/adrian-k3/adrian-k3/main/snake-dark.svg#gh-dark-mode-only" alt="Snake eating contributions (dark)" width="100%" />
-  <img src="https://raw.githubusercontent.com/adrian-k3/adrian-k3/main/snake-light.svg#gh-light-mode-only" alt="Snake eating contributions (light)" width="100%" />
-</div>
-
-<!-- Featured Projects -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/adrian-k3/adrian-k3/main/projects.svg" alt="Featured Projects" width="100%" />
 </div>
